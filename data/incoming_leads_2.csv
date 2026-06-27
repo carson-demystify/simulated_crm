@@ -1,0 +1,23 @@
+lead_id,customer_name,zip_code,desired_date,desired_time,job_type,description
+L2-001,Howard Diaz,90621,2026-03-30,08:00,tune up,"Annual maintenance, two systems"
+L2-002,Grace Whitman,90603,2026-03-30,10:00,diagnostics,Unit tripping breaker
+L2-003,Ronald Espinoza,90601,2026-03-31,12:00,diagnostics,Thermostat reads wrong temp
+L2-004,Yvonne Castillo,92660,2026-04-01,08:00,warranty,Warranty coil replacement
+L2-005,Derek Maxwell,90601,2026-04-01,10:00,estimate,Quote for full system replacement
+L2-006,Tabitha Flores,93657,2026-04-02,08:00,diagnostics,AC not turning on
+L2-007,Walter Quinn,90601,2026-04-02,10:00,warranty,Warranty check on blower assembly
+L2-008,Sandra Bly,90605,2026-04-02,12:00,diagnostics,Strange smell when running
+L2-009,Curtis Hahn,91792,2026-04-03,08:00,estimate,Replace 20-year-old AC unit
+L2-010,Eleanor Frost,92804,2026-04-03,10:00,tune up,Pre-summer tune up
+L2-011,Gilbert Reyes,90631,2026-04-03,12:00,estimate,New high-efficiency furnace quote
+L2-012,Helen Price,90602,2026-03-30,14:00,diagnostics,Intermittent cooling loss
+L2-013,Isaac Boone,92804,2026-03-31,10:00,diagnostics,Ignitor keeps failing
+L2-014,Janet Cross,91744,2026-04-01,08:00,estimate,Whole-home replacement quote
+L2-015,Keith Ames,90015,2026-04-02,16:00,diagnostics,Burning smell from unit
+L2-016,Leah Stone,90601,2026-03-30,08:00,warranty,Warranty compressor inspection
+L2-017,Miguel Rios,90621,2026-03-31,08:00,tune up,Dual-system tune up
+L2-018,Nina Wells,90603,2026-04-03,12:00,diagnostics,Breaker trips on startup
+L2-019,Omar Tate,90601,2026-03-31,16:00,diagnostics,Thermostat not responding
+L2-020,Penny Lane,92660,2026-04-03,08:00,warranty,Warranty fan motor replacement
+L2-021,Quincy Bell,90601,2026-04-01,12:00,estimate,"Estimate for new condenser — multiple estimate techs free, Andrew rank 1"
+L2-022,Rita Gomez,93657,2026-04-03,14:00,diagnostics,System not powering on

@@ -1,0 +1,11 @@
+lead_id,customer_name,zip_code,desired_date,desired_time,job_type,description
+L1-001,Maria Lopez,90602,2026-03-23,08:00,diagnostics,"AC not cooling, intermittent fault"
+L1-002,David Chen,92804,2026-03-24,08:00,diagnostics,"No heat, suspected ignitor"
+L1-003,Sarah Kim,91744,2026-03-25,08:00,estimate,New AC system installation quote
+L1-004,James Carter,90015,2026-03-26,08:00,diagnostics,Furnace making loud noise
+L1-005,Linda Park,90601,2026-03-27,08:00,warranty,Warranty claim on compressor
+L1-006,Kevin Tran,90603,2026-03-23,10:00,diagnostics,Unit short cycling
+L1-007,Nora Patel,90250,2026-03-24,12:00,diagnostics,Weak airflow from vents
+L1-008,Oscar Reyes,90631,2026-03-26,08:00,tune up,Annual maintenance visit
+L1-009,Paula Stein,91745,2026-03-23,08:00,estimate,Replace aging rooftop unit
+L1-010,Quinn Baker,92843,2026-03-24,10:00,tune up,Pre-season tune up

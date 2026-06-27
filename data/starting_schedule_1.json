@@ -1,0 +1,227 @@
+{
+  "Andrew S.": {
+    "employee_id": "1",
+    "employee_name": "Andrew S.",
+    "appointments": [
+      {
+        "type": "estimate",
+        "reference_number": "EST-1102",
+        "description": "Estimate (installation and replacement) - ductless quote",
+        "scheduled_start": "2026-03-23T14:00:00-07:00",
+        "scheduled_end": "2026-03-23T16:00:00-07:00",
+        "employee_id": "1",
+        "employee_name": "Andrew S.",
+        "customer_name": "Paul Nguyen",
+        "zip_code": "91745",
+        "city": "Hacienda Heights",
+        "explanation": null
+      },
+      {
+        "type": "estimate",
+        "reference_number": "EST-1101",
+        "description": "Estimate (installation and replacement) - full system quote",
+        "scheduled_start": "2026-03-25T12:00:00-07:00",
+        "scheduled_end": "2026-03-25T14:00:00-07:00",
+        "employee_id": "1",
+        "employee_name": "Andrew S.",
+        "customer_name": "Gloria Mendez",
+        "zip_code": "92840",
+        "city": "Garden Grove",
+        "explanation": null
+      },
+      {
+        "type": "estimate",
+        "reference_number": "EST-1103",
+        "description": "Estimate (installation and replacement) - heat pump",
+        "scheduled_start": "2026-03-27T08:00:00-07:00",
+        "scheduled_end": "2026-03-27T10:00:00-07:00",
+        "employee_id": "1",
+        "employee_name": "Andrew S.",
+        "customer_name": "Rita Gomez",
+        "zip_code": "91748",
+        "city": "Rowland Heights",
+        "explanation": null
+      }
+    ]
+  },
+  "Alex K.": {
+    "employee_id": "2",
+    "employee_name": "Alex K.",
+    "appointments": [
+      {
+        "type": "tune up",
+        "reference_number": "INV-1105",
+        "description": "Tune up - filter replacement",
+        "scheduled_start": "2026-03-23T10:00:00-07:00",
+        "scheduled_end": "2026-03-23T12:00:00-07:00",
+        "employee_id": "2",
+        "employee_name": "Alex K.",
+        "customer_name": "Chris Alvarez",
+        "zip_code": "92841",
+        "city": "Garden Grove",
+        "explanation": null
+      },
+      {
+        "type": "tune up",
+        "reference_number": "INV-1104",
+        "description": "Tune up - seasonal AC maintenance",
+        "scheduled_start": "2026-03-24T14:00:00-07:00",
+        "scheduled_end": "2026-03-24T16:00:00-07:00",
+        "employee_id": "2",
+        "employee_name": "Alex K.",
+        "customer_name": "Brian Wallace",
+        "zip_code": "92843",
+        "city": "Garden Grove",
+        "explanation": null
+      },
+      {
+        "type": "diagnostics",
+        "reference_number": "INV-1106",
+        "description": "Diagnostics (repair) - capacitor check",
+        "scheduled_start": "2026-03-26T08:00:00-07:00",
+        "scheduled_end": "2026-03-26T10:00:00-07:00",
+        "employee_id": "2",
+        "employee_name": "Alex K.",
+        "customer_name": "Diana Ortiz",
+        "zip_code": "92805",
+        "city": "Anaheim",
+        "explanation": null
+      }
+    ]
+  },
+  "Peter J.": {
+    "employee_id": "3",
+    "employee_name": "Peter J.",
+    "appointments": [
+      {
+        "type": "tune up",
+        "reference_number": "INV-1108",
+        "description": "Tune up - spring maintenance",
+        "scheduled_start": "2026-03-23T08:00:00-07:00",
+        "scheduled_end": "2026-03-23T10:00:00-07:00",
+        "employee_id": "3",
+        "employee_name": "Peter J.",
+        "customer_name": "Ben Cho",
+        "zip_code": "90631",
+        "city": "La Habra",
+        "explanation": null
+      },
+      {
+        "type": "tune up",
+        "reference_number": "INV-1109",
+        "description": "Tune up - coil cleaning",
+        "scheduled_start": "2026-03-24T12:00:00-07:00",
+        "scheduled_end": "2026-03-24T14:00:00-07:00",
+        "employee_id": "3",
+        "employee_name": "Peter J.",
+        "customer_name": "Carmen Lee",
+        "zip_code": "90621",
+        "city": "Buena Park",
+        "explanation": null
+      },
+      {
+        "type": "estimate",
+        "reference_number": "EST-1107",
+        "description": "Estimate (installation and replacement) - furnace replacement",
+        "scheduled_start": "2026-03-26T10:00:00-07:00",
+        "scheduled_end": "2026-03-26T12:00:00-07:00",
+        "employee_id": "3",
+        "employee_name": "Peter J.",
+        "customer_name": "Anita Rao",
+        "zip_code": "90631",
+        "city": "La Habra",
+        "explanation": null
+      }
+    ]
+  },
+  "Jae Y.": {
+    "employee_id": "4",
+    "employee_name": "Jae Y.",
+    "appointments": [
+      {
+        "type": "tune up",
+        "reference_number": "INV-1110",
+        "description": "Tune up - heater inspection",
+        "scheduled_start": "2026-03-23T12:00:00-07:00",
+        "scheduled_end": "2026-03-23T14:00:00-07:00",
+        "employee_id": "4",
+        "employee_name": "Jae Y.",
+        "customer_name": "Henry Cho",
+        "zip_code": "90601",
+        "city": "Whittier",
+        "explanation": null
+      },
+      {
+        "type": "diagnostics",
+        "reference_number": "INV-1111",
+        "description": "Diagnostics (repair) - thermostat fault",
+        "scheduled_start": "2026-03-24T08:00:00-07:00",
+        "scheduled_end": "2026-03-24T10:00:00-07:00",
+        "employee_id": "4",
+        "employee_name": "Jae Y.",
+        "customer_name": "Irene Park",
+        "zip_code": "90602",
+        "city": "Whittier",
+        "explanation": null
+      },
+      {
+        "type": "diagnostics",
+        "reference_number": "INV-1112",
+        "description": "Diagnostics (repair) - airflow issue",
+        "scheduled_start": "2026-03-27T14:00:00-07:00",
+        "scheduled_end": "2026-03-27T16:00:00-07:00",
+        "employee_id": "4",
+        "employee_name": "Jae Y.",
+        "customer_name": "Jack Wu",
+        "zip_code": "90605",
+        "city": "Whittier",
+        "explanation": null
+      }
+    ]
+  },
+  "Ivan G.": {
+    "employee_id": "5",
+    "employee_name": "Ivan G.",
+    "appointments": [
+      {
+        "type": "warranty",
+        "reference_number": "INV-1115",
+        "description": "Warranty - fan motor replacement",
+        "scheduled_start": "2026-03-23T08:00:00-07:00",
+        "scheduled_end": "2026-03-23T10:00:00-07:00",
+        "employee_id": "5",
+        "employee_name": "Ivan G.",
+        "customer_name": "Frank Miller",
+        "zip_code": "90660",
+        "city": "Pico Rivera",
+        "explanation": null
+      },
+      {
+        "type": "warranty",
+        "reference_number": "INV-1114",
+        "description": "Warranty - control board swap",
+        "scheduled_start": "2026-03-25T14:00:00-07:00",
+        "scheduled_end": "2026-03-25T16:00:00-07:00",
+        "employee_id": "5",
+        "employee_name": "Ivan G.",
+        "customer_name": "Elena Ruiz",
+        "zip_code": "90601",
+        "city": "Whittier",
+        "explanation": null
+      },
+      {
+        "type": "warranty",
+        "reference_number": "INV-1113",
+        "description": "Warranty - compressor follow-up",
+        "scheduled_start": "2026-03-27T10:00:00-07:00",
+        "scheduled_end": "2026-03-27T12:00:00-07:00",
+        "employee_id": "5",
+        "employee_name": "Ivan G.",
+        "customer_name": "Dorothy Vance",
+        "zip_code": "90601",
+        "city": "Whittier",
+        "explanation": null
+      }
+    ]
+  }
+}
